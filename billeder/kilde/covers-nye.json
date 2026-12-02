@@ -1,0 +1,18 @@
+[
+  {"file":"gaeldsafvikling","title":"Gældsafvikling","seg":"Lån og gæld","cols":["","Lavine","Snebold"],
+   "rows":[["Gældfri efter","","46 mdr.","47 mdr.",0],["Renter i alt","","43.172","46.840",0],["Sparet vs. kun minimum","","18.436","14.768",2],["Gældfri","","okt. 2030","nov. 2030",1]]},
+  {"file":"loenomkostningsberegner","title":"Lønomkostningsberegner","seg":"Løn og ansatte","cols":["","","Pr. år"],
+   "rows":[["Løn (32.000 kr./md.)","","","384.000",0],["Pension, ferie og bidrag","","","43.793",0],["Samlet lønomkostning","","","427.793",2],["Timepris ekskl. moms","","","437",1]]},
+  {"file":"udlejningsberegner","title":"Udlejningsberegner","seg":"Udlejning","cols":["","Bundfradrag","Regnskab"],
+   "rows":[["Lejeindtægt pr. år","","54.000","54.000",0],["Fradrag","","40.000","11.500",0],["Skat","","5.180","15.725",2],["Tilbage efter skat","","38.670","28.125",1]]},
+  {"file":"barselsbudget","title":"Barselsbudget","seg":"Familie","cols":["","Normalt","Barsel"],
+   "rows":[["Netto pr. måned","","48.347","38.348",0],["Børneydelse","","","1.826",0],["Udgifter","","41.500","41.500",2],["Overskud pr. måned","","6.847","-1.326",1]]},
+  {"file":"kollektion-laan-og-gaeld","title":"Lån og gæld","seg":"Gældsafvikling med lavine og snebold","cols":["","","Beløb"],
+   "rows":[["Samlet gæld","","","276.000",0],["Ekstra pr. måned","","","1.000",0],["Sparede renter","","","18.436",2],["Gældfri efter","","","46 mdr.",1]]},
+  {"file":"kollektion-loen-og-ansatte","title":"Løn og ansatte","seg":"Lønomkostning og timepris","cols":["","","Pr. år"],
+   "rows":[["Løn","","","384.000",0],["Pension og ferie","","","34.560",0],["Bidrag og forsikring","","","9.233",2],["Lønomkostning i alt","","","427.793",1]]},
+  {"file":"kollektion-udlejning","title":"Udlejning","seg":"Værelse, Airbnb og udlejningsbolig","cols":["","","Pr. år"],
+   "rows":[["Lejeindtægt","","","54.000",0],["Bundfradrag","","","40.000",0],["Skat","","","5.180",2],["Tilbage efter skat","","","38.670",1]]},
+  {"file":"kollektion-familie","title":"Familie","seg":"Barselsbudget for hele orloven","cols":["","","Pr. md."],
+   "rows":[["Netto under barsel","","","38.348",0],["Børneydelse","","","1.826",0],["Udgifter","","","-41.500",2],["Underskud pr. måned","","","-1.326",1]]}
+]

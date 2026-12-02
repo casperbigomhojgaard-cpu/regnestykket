@@ -1,0 +1,7 @@
+# Excel lock files and OS junk
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+# Local Claude settings
+.claude/settings.local.json

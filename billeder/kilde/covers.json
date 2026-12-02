@@ -1,0 +1,22 @@
+[
+  {"file":"likviditetsbudget","title":"Likviditetsbudget","seg":"Virksomhed","cols":["Jan","Feb","Mar"],
+   "rows":[["Indbetalinger fra kunder","48.000","52.500","61.000",0],["Løn og husleje","-31.200","-31.200","-31.200",0],["Moms til betaling","0","-14.800","0",2],["Likviditet ultimo","16.800","23.300","53.100",1]]},
+  {"file":"driftsbudget","title":"Driftsbudget med budgetopfølgning","seg":"Virksomhed","cols":["Budget","Faktisk","Afvigelse"],"calcCol":2,
+   "rows":[["Omsætning","420.000","436.500","16.500",0],["Vareforbrug","-168.000","-171.200","-3.200",0],["Faste omkostninger","-96.000","-93.400","2.600",0],["Resultat før skat","156.000","171.900","15.900",1]]},
+  {"file":"etableringsbudget","title":"Etableringsbudget","seg":"Virksomhed","cols":["","","Beløb"],
+   "rows":[["Inventar og udstyr","","","85.000",0],["Hjemmeside og logo","","","18.000",0],["Varelager","","","40.000",0],["Kapitalbehov i alt","","","143.000",1]]},
+  {"file":"momsregnskab","title":"Momsregnskab","seg":"Virksomhed","cols":["","","Beløb"],
+   "rows":[["Salgsmoms","","","38.750",0],["Købsmoms","","","-12.400",0],["Moms af EU-køb","","","2.100",0],["Moms til betaling","","","28.450",1]]},
+  {"file":"skatteopsparing","title":"Skatteopsparing for selvstændige","seg":"Virksomhed","cols":["","","Beløb"],
+   "rows":[["Forventet overskud","","","540.000",0],["Kommuneskat (din sats)","","","25,0 %",0],["Allerede sparet op","","","60.000",0],["Spar op pr. måned","","","13.900",1]]},
+  {"file":"husholdningsbudget","title":"Husholdningsbudget","seg":"Privatøkonomi","cols":["","","Pr. md."],
+   "rows":[["Indtægt efter skat","","","42.300",0],["Bolig og forsyning","","","-14.600",0],["Mad og dagligvarer","","","-6.800",0],["Til overs hver måned","","","20.900",1]]},
+  {"file":"boligkoebsberegner","title":"Boligkøbsberegner","seg":"Privatøkonomi","cols":["","","Beløb"],
+   "rows":[["Købspris","","","3.450.000",0],["Udbetaling","","","172.500",0],["Tinglysning af skøde og pant","","","65.300",2],["Månedlig udgift efter skat","","","15.240",1]]},
+  {"file":"eje-eller-leje","title":"Eje eller leje","seg":"Privatøkonomi","cols":["","Eje","Leje"],
+   "rows":[["Månedlig udgift","","16.100","13.500",0],["Rente på lån","","4,0 %","",0],["Formue efter 10 år","","1.240.000","980.000",2],["Forskel efter 10 år","","260.000","",1]]},
+  {"file":"kollektion-virksomhed","title":"Virksomhed","seg":"Likviditet, budget, moms og skat","cols":["Jan","Feb","Mar"],
+   "rows":[["Omsætning","48.000","52.500","61.000",0],["Omkostninger","-31.200","-31.200","-31.200",0],["Moms","0","-14.800","0",2],["Likviditet","16.800","23.300","53.100",1]]},
+  {"file":"kollektion-privatoekonomi","title":"Privatøkonomi","seg":"Budget, boligkøb og eje eller leje","cols":["","","Pr. md."],
+   "rows":[["Indtægt efter skat","","","42.300",0],["Bolig","","","-14.600",0],["Forbrug","","","-12.800",0],["Til overs","","","14.900",1]]}
+]
