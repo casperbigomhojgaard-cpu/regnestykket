@@ -15,14 +15,14 @@ Source: "Regnestykket projektoversigt.pdf", status as of 2 December 2026. **The 
 - Two model types: **regelbaseret** (rule-based, must be checked every January) and **evergreen** (no rules to maintain). Keep rule-based models to 10–15.
 - No investment or tax advice: every model is a calculation tool with a disclaimer (forbehold).
 
-## Models (8 live + 4 drafts)
+## Models (12, all live)
 
 | Model | File | Segment | Type | Price |
 |---|---|---|---|---|
-| Gældsafvikling (draft) | Gaeldsafvikling_DK.xlsx | Lån og gæld + Privatøkonomi | Evergreen | 99 kr. |
-| Lønomkostningsberegner (draft) | Loenomkostningsberegner_DK.xlsx | Løn og ansatte + Virksomhed | Regelbaseret (ATP, AUB, Barsel.dk, FIB) | 129 kr. |
-| Udlejningsberegner (draft) | Udlejningsberegner_DK.xlsx | Udlejning + Privatøkonomi | Regelbaseret (bundfradrag) | 129 kr. |
-| Barselsbudget (draft) | Barselsbudget_DK.xlsx | Familie + Privatøkonomi | Regelbaseret (dagpenge, børneydelse) | 99 kr. |
+| Gældsafvikling | Gaeldsafvikling_DK.xlsx | Lån og gæld + Privatøkonomi | Evergreen | 99 kr. |
+| Lønomkostningsberegner | Loenomkostningsberegner_DK.xlsx | Løn og ansatte + Virksomhed | Regelbaseret (ATP, AUB, Barsel.dk, FIB) | 129 kr. |
+| Udlejningsberegner | Udlejningsberegner_DK.xlsx | Udlejning + Privatøkonomi | Regelbaseret (bundfradrag) | 129 kr. |
+| Barselsbudget | Barselsbudget_DK.xlsx | Familie + Privatøkonomi | Regelbaseret (dagpenge, børneydelse) | 99 kr. |
 | Likviditetsbudget | Likviditetsbudget_DK.xlsx | Virksomhed | Evergreen (momsfrister) | 149 kr. |
 | Driftsbudget med budgetopfølgning | Driftsbudget_DK.xlsx | Virksomhed | Evergreen | 149 kr. |
 | Etableringsbudget | Etableringsbudget_DK.xlsx | Virksomhed | Evergreen | 99 kr. |
@@ -43,7 +43,7 @@ All 8 original model files are in `models/` (since 2 Dec 2026), next to the 4 ne
 - Script tips: save .ps1 as UTF-8 **with BOM** (Windows PowerShell 5.1); write numbers with `.Formula = "$n"`, not `.Value2`; don't use `$Input` as a name; PowerShell variables are case-insensitive (`$P` = `$p`).
 - Unverified 2027 rates are inputs on each model's Satser sheet with a note: Løn (AES and arbejdsskadeforsikring are estimates), Barsel (børneydelse 2027 from a secondary source), Udlejning (whether room rental lowers ejendomsværdiskat is marked "skøn"). Check before activating.
 - Checked in Excel by the owner on 2 Dec 2026.
-- **Shopify status:** created as **Draft** on 2 Dec 2026 via CSV import (`produkter-nye.csv`; texts in `produkter-nye.md`), SKUs DK-09 to DK-12, with covers. Prices are proposals. The owner attached each .xlsx under Digital Products on 2 Dec 2026 (checked: one asset each, matching file and size). **Still Draft:** setting them Active needs the owner's explicit go-ahead.
+- **Shopify status:** created as **Draft** on 2 Dec 2026 via CSV import (`produkter-nye.csv`; texts in `produkter-nye.md`), SKUs DK-09 to DK-12, with covers. Prices are proposals. The owner attached each .xlsx under Digital Products on 2 Dec 2026 (checked: one asset each, matching file and size). Set **Active** on 2 Dec 2026 with the owner's go-ahead (prices 99/129/129/99 kr.); checked on the storefront.
 
 **Shared design:** Danish language, dark blue `#1F3A5F`, yellow input cells with blue text, and sheets for Vejledning (guide), example figures and forbehold (disclaimer). Tested in LibreOffice and checked in Excel by the owner (2 Dec 2026).
 
@@ -76,7 +76,7 @@ The tax reform agreement of 12 Nov 2026 (government + DF) is **agreed but not pa
 - **Domain:** regnestykket.dk, bought at Simply.com, DNS via the Shopify template, TLS active.
 - **Payment:** Shopify Payments (card, Apple Pay, Google Pay, Shop Pay). MobilePay also shows at checkout.
 - **Delivery:** The Shopify Digital Products app emails a download link. Tested and working.
-- **Collections:** Virksomhed (tag `Selvstændig`) and Privatøkonomi (tag `Privatøkonomi`). Added 2 Dec 2026, each with its own cover (`kollektion-*.png` in Files): Lån og gæld, Løn og ansatte, Udlejning, Familie (smart, tag = the collection name). They hold only draft products so far, and they aren't on the front page or in menus yet.
+- **Collections:** Virksomhed (tag `Selvstændig`) and Privatøkonomi (tag `Privatøkonomi`). Added 2 Dec 2026, each with its own cover (`kollektion-*.png` in Files): Lån og gæld, Løn og ansatte, Udlejning, Familie (smart, tag = the collection name). Handles: `lan-og-gaeld`, `lon-og-ansatte`, `udlejning`, `familie`. Since 2 Dec 2026 all six collections are in the front page's "Find den rigtige model" section (order: Virksomhed, Privatøkonomi, Løn og ansatte, Lån og gæld, Udlejning, Familie; 3 columns on desktop, 2 on mobile). They aren't in the menus.
 - **Product import:** Products → Import accepts a CSV with `Image Src` URLs (GitHub raw links work) and `Status` = draft. The file field is inside an `s-internal-drop-zone` shadow root; Claude can fill it from JavaScript with a `File` built from a string (no fetch needed).
 - **Right of withdrawal (fortrydelsesret):**
   - A consent checkbox in the cart (app). It blocks "Gå til betaling" when unticked.
