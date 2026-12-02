@@ -5,8 +5,7 @@ Source: "Regnestykket projektoversigt.pdf", status as of 2 December 2026. **The 
 
 **Open at end of 2 Dec 2026, most urgent first:**
 1. Click Shopify's verification email in regnestykkett@gmail.com. The sender email is "Unverified" until then.
-2. Add 2–3 screenshots per product (see "Before launch" item 2). The owner checked all models in Excel on 2 Dec 2026.
-3. Update the rule-based models to 2027 rates, or change the FAQ answer "Er satserne opdaterede?" (see "Rates checked").
+2. Update the rule-based models to 2027 rates, or change the FAQ answer "Er satserne opdaterede?" (see "Rates checked").
 
 ## Strategy
 
@@ -108,9 +107,14 @@ The tax reform agreement of 12 Nov 2026 (government + DF) is **agreed but not pa
      - Footer newsletter text: "Tilmeld dig nyhedsbrevet" / "Få besked, når der kommer nye modeller."
      - Texts are in `Forside-tekster.md`.
    - Still to do:
-     - **Cover images uploaded 2 Dec 2026** (in `billeder/`, 2000×2000 PNG, branded illustrations with example figures, not screenshots). Checked on the storefront: each product has its own cover as its only image, and both collections have theirs instead of the clothing placeholders. The theme uses the product title as alt text.
-       - Next: add 2–3 real screenshots per product as image 2–3 after the Excel test (item 2).
+     - **Cover images uploaded 2 Dec 2026** (in `billeder/`, 2000×2000 PNG, branded illustrations with example figures, not screenshots). Checked on the storefront: each product has its own cover as image 1, and both collections have theirs instead of the clothing placeholders.
        - To regenerate: edit `billeder/kilde/covers.json` and run `billeder/kilde/covers.ps1 -Json <json> -OutDir <folder>` in Windows PowerShell (System.Drawing, Segoe UI). Yellow cells are inputs; row type 2 / `calcCol` marks calculated values.
+     - **Screenshots added 2 Dec 2026:** every product has 2–3 Excel screenshots after the cover (35 in all), with Danish alt text ("<Model> i Excel – <titel>: <undertekst>"). Checked on the storefront.
+       - Files: `billeder/skaermbilleder/<model>-2..4.png` (2000×2000, a sheet area on a branded canvas with a heading).
+       - To regenerate: edit `models/kilde/screenshots.json` (file, sheet, range, title, subtitle) and run `models/kilde/screenshots.ps1` in Windows PowerShell (`-Only <prefix>` for one model). It uses Excel COM with Danish separators. The clipboard sometimes fails; rerun the failed models with `-Only`. Keep crops to about 8 columns, because wider sheets become unreadable.
+       - To attach them: Products → Import `produkter-skaermbilleder.csv` (Handle, Title, Image Src, Image Position, Image Alt Text; the cover's CDN URL is position 1). Tick "Overwrite products with matching handles" and untick "Publish new products".
+         - Tested on a draft copy first: only the images change. Price, description, SKU, status, SEO and the variant id (and so the Digital Products file) stay. The preview shows price 0,00 and status Active anyway; ignore that.
+         - A re-import replaces all images with those in the CSV. Shopify stores the files with a suffix (`etableringsbudget-2_<uuid>.png`).
      - FAQ decisions (2 Dec 2026): reuse answer now matches terms §8 (own use, household or own business, no sharing/reselling). No promise of free January updates. Keep "Lavet til Microsoft Excel" in descriptions, terms and FAQ, and the owner has checked the models in Excel (2 Dec 2026).
      - The FAQ "Er satserne opdaterede?" says the models use 2027 rates and that rates are editable. Neither is verified: the models still have the old rates (see "Rates checked" above). Update the models or the answer before promoting.
    - Fixed 2 Dec 2026 after a full storefront review (desktop and mobile):
@@ -123,7 +127,7 @@ The tax reform agreement of 12 Nov 2026 (government + DF) is **agreed but not pa
      - Front page SEO title "Regnestykket – Excel-modeller bygget til danske regler" and meta description (Online Store → Preferences).
      - Hero image alt text.
      - Vendor changed from "My Store" to Regnestykket on all 8 products.
-2. ~~Test all models in Excel~~ Done 2 Dec 2026. Still: take 2–3 screenshots per product.
+2. ~~Test all models in Excel, add screenshots~~ Done 2 Dec 2026.
 3. ~~Policies~~ Done 2 Dec 2026. Still worth having a lawyer or forbrug.dk/datatilsynet.dk check the texts.
 4. Check the tax rates listed above.
 5. ~~Archive test order #1001, turn off test mode, remove password~~ Done 2 Dec 2026.
