@@ -5,7 +5,7 @@ Source: "Regnestykket projektoversigt.pdf", status as of 2 December 2026. **The 
 
 **Open at end of 2 Dec 2026, most urgent first:**
 1. Click Shopify's verification email in regnestykkett@gmail.com. The sender email is "Unverified" until then.
-2. Test all 8 models in Excel and add 2–3 screenshots per product (see "Before launch" item 2).
+2. Add 2–3 screenshots per product (see "Before launch" item 2). The owner checked all models in Excel on 2 Dec 2026.
 3. Update the rule-based models to 2027 rates, or change the FAQ answer "Er satserne opdaterede?" (see "Rates checked").
 
 ## Strategy
@@ -42,10 +42,10 @@ All 8 original model files are in `models/` (since 2 Dec 2026), next to the 4 ne
 - Build scripts in `models/kilde/`: `xlbuild.ps1` (shared helpers and design), `build-gaeldsafvikling.ps1`, `build-loenomkostning.ps1`, `build-udlejning.ps1`, `build-barselsbudget.ps1`. `test-models.ps1` switches inputs to other branches and reports formula errors (all 0 on 2 Dec 2026).
 - Script tips: save .ps1 as UTF-8 **with BOM** (Windows PowerShell 5.1); write numbers with `.Formula = "$n"`, not `.Value2`; don't use `$Input` as a name; PowerShell variables are case-insensitive (`$P` = `$p`).
 - Unverified 2027 rates are inputs on each model's Satser sheet with a note: Løn (AES and arbejdsskadeforsikring are estimates), Barsel (børneydelse 2027 from a secondary source), Udlejning (whether room rental lowers ejendomsværdiskat is marked "skøn"). Check before activating.
-- Not yet opened in real Excel by the owner, same as the other 8.
-- **Shopify status:** created as **Draft** on 2 Dec 2026 via CSV import (`produkter-nye.csv`; texts in `produkter-nye.md`), SKUs DK-09 to DK-12, with covers. Prices are proposals. **No file is attached yet:** the owner must add each .xlsx under Digital Products → Add asset → File, then set the product Active.
+- Checked in Excel by the owner on 2 Dec 2026.
+- **Shopify status:** created as **Draft** on 2 Dec 2026 via CSV import (`produkter-nye.csv`; texts in `produkter-nye.md`), SKUs DK-09 to DK-12, with covers. Prices are proposals. The owner attached each .xlsx under Digital Products on 2 Dec 2026 (checked: one asset each, matching file and size). **Still Draft:** setting them Active needs the owner's explicit go-ahead.
 
-**Shared design:** Danish language, dark blue `#1F3A5F`, yellow input cells with blue text, and sheets for Vejledning (guide), example figures and forbehold (disclaimer). All tested in LibreOffice, **not yet in Excel**.
+**Shared design:** Danish language, dark blue `#1F3A5F`, yellow input cells with blue text, and sheets for Vejledning (guide), example figures and forbehold (disclaimer). Tested in LibreOffice and checked in Excel by the owner (2 Dec 2026).
 
 ### Rates checked 2 Dec 2026 (models not yet updated)
 
@@ -111,7 +111,7 @@ The tax reform agreement of 12 Nov 2026 (government + DF) is **agreed but not pa
      - **Cover images uploaded 2 Dec 2026** (in `billeder/`, 2000×2000 PNG, branded illustrations with example figures, not screenshots). Checked on the storefront: each product has its own cover as its only image, and both collections have theirs instead of the clothing placeholders. The theme uses the product title as alt text.
        - Next: add 2–3 real screenshots per product as image 2–3 after the Excel test (item 2).
        - To regenerate: edit `billeder/kilde/covers.json` and run `billeder/kilde/covers.ps1 -Json <json> -OutDir <folder>` in Windows PowerShell (System.Drawing, Segoe UI). Yellow cells are inputs; row type 2 / `calcCol` marks calculated values.
-     - FAQ decisions (2 Dec 2026): reuse answer now matches terms §8 (own use, household or own business, no sharing/reselling). No promise of free January updates. Keep "Lavet til Microsoft Excel" in descriptions, terms and FAQ, but **test in Excel before promoting the shop**.
+     - FAQ decisions (2 Dec 2026): reuse answer now matches terms §8 (own use, household or own business, no sharing/reselling). No promise of free January updates. Keep "Lavet til Microsoft Excel" in descriptions, terms and FAQ, and the owner has checked the models in Excel (2 Dec 2026).
      - The FAQ "Er satserne opdaterede?" says the models use 2027 rates and that rates are editable. Neither is verified: the models still have the old rates (see "Rates checked" above). Update the models or the answer before promoting.
    - Fixed 2 Dec 2026 after a full storefront review (desktop and mobile):
      - English theme texts replaced with Danish in the theme editor:
@@ -123,7 +123,7 @@ The tax reform agreement of 12 Nov 2026 (government + DF) is **agreed but not pa
      - Front page SEO title "Regnestykket – Excel-modeller bygget til danske regler" and meta description (Online Store → Preferences).
      - Hero image alt text.
      - Vendor changed from "My Store" to Regnestykket on all 8 products.
-2. Test all models in Excel and take 2–3 screenshots per product.
+2. ~~Test all models in Excel~~ Done 2 Dec 2026. Still: take 2–3 screenshots per product.
 3. ~~Policies~~ Done 2 Dec 2026. Still worth having a lawyer or forbrug.dk/datatilsynet.dk check the texts.
 4. Check the tax rates listed above.
 5. ~~Archive test order #1001, turn off test mode, remove password~~ Done 2 Dec 2026.
