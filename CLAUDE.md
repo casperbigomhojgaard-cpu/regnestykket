@@ -36,7 +36,7 @@ Prices lowered on 2 Dec 2026 (old: 249/249/149/199/199/129/199/149, in table ord
 
 **Fixed 2 Dec 2026:** the Momsregnskab product delivered the Likviditetsbudget file. It now has Momsregnskab_DK.xlsx (53 kB) as its only asset, and Likviditetsbudget kept its own file. Every product now has its own file. Digital Products' "Add asset → File" needs the OS file picker, so the owner uploads files; Claude can't (the admin's CSP blocks localhost fetches, and the browser pane has no popups or file paste). Removing an asset under "Manage assets" only detaches it from that product.
 
-Of the 8 original model files only `models/Momsregnskab_DK.xlsx` is here (copied from Downloads 2 Dec 2026). Put the other 7 in `models/` when added.
+Of the 8 original model files, 5 are in `models/` (2 Dec 2026): Momsregnskab, Skatteopsparing, Etableringsbudget, Husholdningsbudget, Boligkoebsberegner. **Still missing:** Likviditetsbudget_DK.xlsx, Driftsbudget_DK.xlsx, Eje_eller_leje_DK.xlsx.
 
 **4 new models (built 2 Dec 2026, in `models/`, built with Excel COM):**
 - Build scripts in `models/kilde/`: `xlbuild.ps1` (shared helpers and design), `build-gaeldsafvikling.ps1`, `build-loenomkostning.ps1`, `build-udlejning.ps1`, `build-barselsbudget.ps1`. `test-models.ps1` switches inputs to other branches and reports formula errors (all 0 on 2 Dec 2026).
@@ -151,7 +151,8 @@ The tax reform agreement of 12 Nov 2026 (government + DF) is **agreed but not pa
   - The repo is **public**. The owner chose on 2 Dec 2026 to keep everything in it anyway, including the paid .xlsx models, which anyone can download while it stays public. Making it private is the owner's call (GitHub → Settings → Danger Zone); after that, "Upload from URL" with raw links stops working.
   - `C:\Users\cbh\regnestykket-filer` is the old clone (images only); it's no longer needed.
   - To add images to Shopify while the repo is public: commit and push, then Shopify → Content → Files → "…" → "Upload from URL" with `https://raw.githubusercontent.com/casperbigomhojgaard-cpu/regnestykket/main/<path>`. The file keeps its name, so avoid names already in Files. `produkter/` and `blog/*.png` hold the images uploaded that way.
-  - `docs/` holds the original project overview PDF.
+  - `docs/` holds the original project overview PDF. `billeder/regnestykket_hero.jpg` is the front-page hero, downloaded from Shopify Files.
+  - `shopify/` is a copy of the live shop's public content: blog articles as published, the contact page, the 5 policies, `produkter.json` and `kollektioner.json` (active products only). Refresh it with `shopify/eksport.ps1` (it pauses between requests because of rate limits). Theme settings and section Custom CSS are not exported.
 - More Google articles answering what customers search for, linking to the models.
 - Next models: Debitorstyring, Løn vs. udbytte, Lånesammenligning. (Lønomkostningsberegner, Gældsafvikling, Barselsbudget and Udlejningsberegner were built 2 Dec 2026.)
 - Later segments: expats (English), private investors, private landlords.
