@@ -1,0 +1,48 @@
+﻿[
+  {"file":"Likviditetsbudget_DK.xlsx","sheet":"Likviditetsbudget","range":"A1:H35","out":"likviditetsbudget-2","title":"Likviditetsbudget","subtitle":"Pengestrømmen måned for måned inkl. moms og A-skat"},
+  {"file":"Likviditetsbudget_DK.xlsx","sheet":"Likviditetsbudget","range":"A48:J64","out":"likviditetsbudget-3","title":"Likviditet pr. måned","subtitle":"Se i god tid, hvornår kassen bliver stram"},
+  {"file":"Likviditetsbudget_DK.xlsx","sheet":"Forudsætninger","range":"A1:G26","out":"likviditetsbudget-4","title":"Forudsætninger","subtitle":"Momsperiode, startsaldo og kredit"},
+
+  {"file":"Driftsbudget_DK.xlsx","sheet":"Budget","range":"A1:H47","out":"driftsbudget-2","title":"Budget","subtitle":"Resultatbudget måned for måned (her de første 6 måneder)"},
+  {"file":"Driftsbudget_DK.xlsx","sheet":"Opfølgning","range":"A1:G43","out":"driftsbudget-3","title":"Budgetopfølgning","subtitle":"Realiseret mod budget år til dato"},
+  {"file":"Driftsbudget_DK.xlsx","sheet":"Budget","range":"A49:J65","out":"driftsbudget-4","title":"Omsætning og resultat","subtitle":"Budgettet som graf, måned for måned"},
+
+  {"file":"Etableringsbudget_DK.xlsx","sheet":"Etableringsbudget","range":"A1:F37","out":"etableringsbudget-2","title":"Kapitalbehov","subtitle":"Hvad det koster at komme i gang – inkl. moms og likviditetsreserve"},
+  {"file":"Etableringsbudget_DK.xlsx","sheet":"Etableringsbudget","range":"A39:F61","out":"etableringsbudget-3","title":"Finansiering og lån","subtitle":"Hvor pengene kommer fra, og hvad lånene koster om måneden"},
+
+  {"file":"Momsregnskab_DK.xlsx","sheet":"Momsangivelse","range":"A1:F28","out":"momsregnskab-2","title":"Momsangivelse","subtitle":"Tallene til TastSelv Erhverv, periode for periode"},
+  {"file":"Momsregnskab_DK.xlsx","sheet":"Bilag","range":"A1:I20","out":"momsregnskab-3","title":"Bilag","subtitle":"Ét bilag pr. linje – momsen beregnes automatisk"},
+  {"file":"Momsregnskab_DK.xlsx","sheet":"Indstillinger","range":"A1:H23","out":"momsregnskab-4","title":"Indstillinger","subtitle":"Virksomhed, momsperiode og konti"},
+
+  {"file":"Skatteopsparing_DK.xlsx","sheet":"Oversigt","range":"A1:H29","out":"skatteopsparing-2","title":"Oversigt","subtitle":"Står der nok på skattekontoen?"},
+  {"file":"Skatteopsparing_DK.xlsx","sheet":"Skatteberegning","range":"A1:D31","out":"skatteopsparing-3","title":"Skatteberegning","subtitle":"Forenklet skøn over årets skat"},
+  {"file":"Skatteopsparing_DK.xlsx","sheet":"Fakturaer","range":"A1:K16","out":"skatteopsparing-4","title":"Fakturaer","subtitle":"Hvor meget du skal sætte til side af hver faktura"},
+
+  {"file":"Husholdningsbudget_DK.xlsx","sheet":"Budget","range":"A1:K40","out":"husholdningsbudget-2","title":"Budget","subtitle":"Indtægter og udgifter for én eller to voksne"},
+  {"file":"Husholdningsbudget_DK.xlsx","sheet":"Fordeling","range":"A1:D20","out":"husholdningsbudget-3","title":"Fair fordeling","subtitle":"Hvem betaler hvad af de fælles udgifter"},
+  {"file":"Husholdningsbudget_DK.xlsx","sheet":"Budgetkonto","range":"A42:I56","out":"husholdningsbudget-4","title":"Budgetkonto","subtitle":"Saldoen måned for måned, når de faste udgifter forfalder"},
+
+  {"file":"Boligkoebsberegner_DK.xlsx","sheet":"Resultat","range":"A1:C31","out":"boligkoebsberegner-2","title":"Resultat","subtitle":"Boligudgift pr. måned efter skat og kontanter til købet"},
+  {"file":"Boligkoebsberegner_DK.xlsx","sheet":"Låneforløb","range":"A37:K52","out":"boligkoebsberegner-3","title":"Restgæld og friværdi","subtitle":"Sådan udvikler lånene og friværdien sig år for år"},
+  {"file":"Boligkoebsberegner_DK.xlsx","sheet":"Rentetest","range":"A1:G11","out":"boligkoebsberegner-4","title":"Rentetest","subtitle":"Hvad hvis renten stiger?"},
+
+  {"file":"Eje_eller_leje_DK.xlsx","sheet":"Resultat","range":"A1:C37","out":"eje-eller-leje-2","title":"Resultat","subtitle":"Din formue efter 10 år – eje eller leje"},
+  {"file":"Eje_eller_leje_DK.xlsx","sheet":"Beregner","range":"A1:C40","out":"eje-eller-leje-3","title":"Beregner","subtitle":"Køb, lån, husleje og forudsætninger"},
+  {"file":"Eje_eller_leje_DK.xlsx","sheet":"Forløb","range":"A1:I34","out":"eje-eller-leje-4","title":"Forløb år for år","subtitle":"Udgiften til at eje og til at leje"},
+
+  {"file":"Gaeldsafvikling_DK.xlsx","sheet":"Resultat","range":"A1:H51","out":"gaeldsafvikling-2","title":"Resultat","subtitle":"Lavine, snebold og kun minimum sammenlignet"},
+  {"file":"Gaeldsafvikling_DK.xlsx","sheet":"Gæld","range":"A1:I24","out":"gaeldsafvikling-3","title":"Din gæld","subtitle":"Op til 10 lån med restgæld, rente og minimumsydelse"},
+  {"file":"Gaeldsafvikling_DK.xlsx","sheet":"Plan lavine","range":"A1:G30","out":"gaeldsafvikling-4","title":"Plan måned for måned","subtitle":"Hvad du skal betale på hver gæld"},
+
+  {"file":"Loenomkostningsberegner_DK.xlsx","sheet":"Beregning","range":"A1:B24","out":"loenomkostningsberegner-2","title":"Medarbejderen","subtitle":"Løn, timer, ferieordning og pension"},
+  {"file":"Loenomkostningsberegner_DK.xlsx","sheet":"Beregning","range":"A26:C43","out":"loenomkostningsberegner-3","title":"Lønomkostning","subtitle":"Hvad medarbejderen koster ud over lønnen"},
+  {"file":"Loenomkostningsberegner_DK.xlsx","sheet":"Beregning","range":"A45:B59","out":"loenomkostningsberegner-4","title":"Timepris","subtitle":"Hvad en fakturerbar time mindst skal koste"},
+
+  {"file":"Udlejningsberegner_DK.xlsx","sheet":"Værelse","range":"A1:D34","out":"udlejningsberegner-2","title":"Værelse","subtitle":"Bundfradrag eller regnskab – hvad giver mindst skat?"},
+  {"file":"Udlejningsberegner_DK.xlsx","sheet":"Hel bolig","range":"A1:D46","out":"udlejningsberegner-3","title":"Udlejningsbolig","subtitle":"Overskud, skat, pengestrøm og afkast"},
+  {"file":"Udlejningsberegner_DK.xlsx","sheet":"Korttid","range":"A1:D18","out":"udlejningsberegner-4","title":"Korttidsudlejning","subtitle":"Helårsbolig eller sommerhus, fx via Airbnb"},
+
+  {"file":"Barselsbudget_DK.xlsx","sheet":"Budget","range":"A1:I56","out":"barselsbudget-2","title":"Budget","subtitle":"Husstandens økonomi måned for måned under barslen"},
+  {"file":"Barselsbudget_DK.xlsx","sheet":"Indstillinger","range":"A1:D32","out":"barselsbudget-3","title":"Indstillinger","subtitle":"Løn, orlov og hvem der tager hvilke uger"},
+  {"file":"Barselsbudget_DK.xlsx","sheet":"Uger","range":"A1:H30","out":"barselsbudget-4","title":"Uge for uge","subtitle":"Løn, barselsdagpenge eller ulønnet orlov"}
+]
