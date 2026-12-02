@@ -36,7 +36,7 @@ Prices lowered on 2 Dec 2026 (old: 249/249/149/199/199/129/199/149, in table ord
 
 **Fixed 2 Dec 2026:** the Momsregnskab product delivered the Likviditetsbudget file. It now has Momsregnskab_DK.xlsx (53 kB) as its only asset, and Likviditetsbudget kept its own file. Every product now has its own file. Digital Products' "Add asset → File" needs the OS file picker, so the owner uploads files; Claude can't (the admin's CSP blocks localhost fetches, and the browser pane has no popups or file paste). Removing an asset under "Manage assets" only detaches it from that product.
 
-Of the 8 original model files, 5 are in `models/` (2 Dec 2026): Momsregnskab, Skatteopsparing, Etableringsbudget, Husholdningsbudget, Boligkoebsberegner. **Still missing:** Likviditetsbudget_DK.xlsx, Driftsbudget_DK.xlsx, Eje_eller_leje_DK.xlsx.
+All 8 original model files are in `models/` (since 2 Dec 2026), next to the 4 new ones.
 
 **4 new models (built 2 Dec 2026, in `models/`, built with Excel COM):**
 - Build scripts in `models/kilde/`: `xlbuild.ps1` (shared helpers and design), `build-gaeldsafvikling.ps1`, `build-loenomkostning.ps1`, `build-udlejning.ps1`, `build-barselsbudget.ps1`. `test-models.ps1` switches inputs to other branches and reports formula errors (all 0 on 2 Dec 2026).
